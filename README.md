@@ -20,7 +20,9 @@ A simple command-line interface illustrates how UART interrupts, exception handl
 
 ### Hints
 
-Our QEMU emulated platform doc is available here (recent i.MX8M Mini support): [i.MX8MP](https://www.qemu.org/docs/master/system/arm/imx8m.html)
+Our QEMU emulated platform doc is available here: [i.MX8MP](https://www.qemu.org/docs/master/system/arm/imx8m.html)
+
+i.MX8M Mini support has recently been added on QEMU.
 
 Our DDR beginning seen by QEMU is mapped on *0x40000000* address.
 
